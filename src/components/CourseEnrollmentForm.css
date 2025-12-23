@@ -1,0 +1,457 @@
+/* Course Enrollment Form Styles */
+
+.enrollment-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff8c3a 0%, #ffa94d 25%, #f97316 50%, #ea6322 75%, #d65414 100%);
+  background-size: 400% 400%;
+  animation: meshGradient 15s ease infinite;
+  padding: 40px 20px;
+  font-family: 'Work Sans', system-ui, sans-serif;
+}
+
+@keyframes meshGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.form-wrapper {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 600px;
+  animation: slideUp 0.5s ease-out;
+  margin: 20px 0;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-wrapper h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.form-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.section-title {
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  margin-top: 0;
+}
+
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  animation: slideDown 0.3s ease-out;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.success-message svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Student Info Banner */
+.student-info-banner {
+  background: linear-gradient(135deg, #fdf8ef 0%, #fbedd9 100%);
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px 20px;
+  margin-bottom: 25px;
+  animation: slideDown 0.3s ease-out;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+}
+
+.student-info-banner p {
+  margin: 0;
+  color: #333;
+  font-size: 14px;
+  flex: 0 1 auto;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.student-info-banner svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.student-info-banner p:first-child {
+  margin-top: 0;
+}
+
+.student-info-banner p:last-child {
+  margin-bottom: 0;
+}
+
+.student-info-banner strong {
+  color: #d66520;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-group label[data-required="*"]::after {
+  content: "*";
+  color: #d66520;
+  margin-left: 2px;
+  font-weight: 700;
+}
+
+.form-group input[type='text'],
+.form-group input[type='number'],
+.form-group select {
+  padding: 12px 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  background-color: #ffffff;
+  color: #333;
+}
+
+.form-group input[type='text']:focus,
+.form-group input[type='number']:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #ea9a4d;
+  box-shadow: 0 0 0 3px rgba(234, 154, 77, 0.1);
+}
+
+.form-group input.input-error,
+.form-group select.input-error {
+  border-color: #dc3545;
+  background-color: #fff5f5;
+}
+
+.form-group input.input-error:focus,
+.form-group select.input-error:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+}
+
+/* Enhanced Course Select Dropdown */
+.course-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23ea9a4d' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+.course-select option {
+  padding: 10px;
+  background-color: #ffffff;
+  color: #333;
+  font-family: 'Work Sans', sans-serif;
+}
+
+.course-select option:hover {
+  background: linear-gradient(#ea9a4d, #ea9a4d);
+  background-color: #ea9a4d !important;
+  color: white !important;
+}
+
+.course-select option:checked {
+  background: linear-gradient(#ea9a4d, #ea9a4d);
+  background-color: #ea9a4d !important;
+  color: white !important;
+}
+
+.course-select:hover {
+  border-color: #d66520;
+}
+
+/* Enhanced Months Select Dropdown */
+.months-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23ea9a4d' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+.months-select option {
+  padding: 10px;
+  background-color: #ffffff;
+  color: #333;
+  font-family: 'Work Sans', sans-serif;
+}
+
+.months-select option:hover {
+  background: linear-gradient(#ea9a4d, #ea9a4d);
+  background-color: #ea9a4d !important;
+  color: white !important;
+}
+
+.months-select option:checked {
+  background: linear-gradient(#ea9a4d, #ea9a4d);
+  background-color: #ea9a4d !important;
+  color: white !important;
+}
+
+.months-select:hover {
+  border-color: #d66520;
+}
+
+.form-group input.input-readonly {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  color: #555;
+}
+
+.form-group input.input-readonly:focus {
+  border-color: #e0e0e0;
+  box-shadow: none;
+}
+
+.form-group input.total-fee {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  color: #0d47a1;
+  font-weight: 600;
+  font-size: 16px;
+  border-color: #2196f3 !important;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 6px;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.success-hint {
+  color: #28a745;
+  font-size: 13px;
+  margin-top: 6px;
+  animation: fadeIn 0.2s ease-out;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.success-hint svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.benefit-message {
+  color: #ff9800;
+  font-size: 13px;
+  margin-top: 6px;
+  font-weight: 600;
+  animation: fadeIn 0.2s ease-out;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.benefit-message svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #ea9a4d 0%, #d66520 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(234, 154, 77, 0.3);
+}
+
+.submit-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.submit-btn:disabled {
+  background: linear-gradient(135deg, #ccc 0%, #999 100%);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Discount Codes Info */
+.discount-codes-info {
+  background-color: #fdf8ef;
+  border-left: 4px solid #ea9a4d;
+  padding: 15px;
+  border-radius: 6px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.discount-codes-info h3 {
+  color: #333;
+  margin: 0 0 10px 0;
+  font-size: 14px;
+}
+
+.discount-codes-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.discount-codes-info li {
+  color: #555;
+  font-size: 13px;
+  margin-bottom: 6px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.discount-codes-info li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #d66520;
+  font-weight: bold;
+}
+
+.discount-codes-info li:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .enrollment-container {
+    padding: 30px 15px;
+  }
+
+  .form-wrapper {
+    padding: 30px 20px;
+    margin: 15px 0;
+  }
+
+  .student-info-banner {
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: flex-start;
+  }
+
+  .student-info-banner p {
+    flex: 0 1 auto;
+    white-space: normal;
+  }
+
+  .form-wrapper h1 {
+    font-size: 24px;
+  }
+
+  .form-group input[type='text'],
+  .form-group input[type='number'],
+  .form-group select {
+    padding: 10px 12px;
+    font-size: 16px;
+  }
+
+  .submit-btn {
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .discount-codes-info {
+    padding: 12px;
+  }
+
+  .discount-codes-info h3 {
+    font-size: 13px;
+  }
+
+  .discount-codes-info li {
+    font-size: 12px;
+  }
+}
